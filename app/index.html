@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LBS NEXT LEVEL · הורדת האפליקציה</title>
+<meta name="description" content="קובעים תור ב-LBS NEXT LEVEL, מספרת גברים בנהריה. הורידו את האפליקציה ל-iPhone או ל-Android.">
+<meta property="og:title" content="LBS NEXT LEVEL · הורדת האפליקציה">
+<meta property="og:description" content="קובעים תור אצל הספר שלכם בכמה לחיצות">
+<meta property="og:image" content="https://lbsnextlevel-a11y.github.io/app/icon.png">
+<link rel="icon" href="icon.png">
+<script>
+// שולחים כל אחד לחנות של הטלפון שלו. במחשב נשארים בדף עם שני הכפתורים
+(function(){
+  var IOS='https://apps.apple.com/il/app/lbs-next-level/id6847696711';
+  var ANDROID='https://play.google.com/store/apps/details?id=com.lbsnextlevel.app';
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  var android=/Android/i.test(ua);
+  if(ios) location.replace(IOS); else if(android) location.replace(ANDROID);
+})();
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 85% 0%,#3A2A7A 0%,#231A4C 35%,#0F0B19 75%);color:#F4F1F8;font-family:-apple-system,"Segoe UI",Arial,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}
+main{max-width:420px;padding:40px 24px}
+img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px rgba(201,169,110,.25)}
+h1{font-size:26px;margin:22px 0 6px;letter-spacing:1px}h1 span{color:#C9A96E}
+p{color:#B5AEC4;margin:0 0 26px;font-size:15px}
+a.btn{display:block;margin:12px 0;padding:15px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none}
+.gold{background:linear-gradient(135deg,#E3CC9A,#C9A96E,#B08D52);color:#0F0B19}
+.ghost{border:1px solid rgba(201,169,110,.5);color:#F4F1F8}
+small{display:block;margin-top:26px;color:#7E7691;font-size:12px}
+</style></head><body><main>
+<img src="icon.png" alt="LBS NEXT LEVEL">
+<h1>LBS <span>NEXT LEVEL</span></h1>
+<p>מספרת גברים · המלך שלמה 1, נהריה<br>קובעים תור אצל הספר שלכם בכמה לחיצות</p>
+<a class="btn gold" href="https://apps.apple.com/il/app/lbs-next-level/id6847696711">הורדה ל־iPhone</a>
+<a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.lbsnextlevel.app">הורדה ל־Android</a>
+<small>בטלפון הקישור פותח את החנות המתאימה אוטומטית</small>
+</main></body></html>
